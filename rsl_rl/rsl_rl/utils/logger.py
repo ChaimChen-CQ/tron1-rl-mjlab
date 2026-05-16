@@ -210,7 +210,7 @@ class Logger:
 
             # Print to console
             log_string = f"""{"#" * width}\n"""
-            log_string += f"""\033[1m{f" Learning iteration {it}/{total_it} ".center(width)}\033[0m \n\n"""
+            log_string += f"""\033[1m{f" Learning iteration {it + 1}/{total_it} ".center(width)}\033[0m \n\n"""
 
             # Print run name if provided
             run_name = self.cfg.get("run_name")
